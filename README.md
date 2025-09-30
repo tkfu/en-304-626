@@ -28,4 +28,4 @@ You can submit comments from the issue tracker:
 
 
 > [!warning]
-> This repository does not accept pull requests. Please only use the issue tracker.
+> This repository does not accept merge requests. Please only use the issue tracker.
